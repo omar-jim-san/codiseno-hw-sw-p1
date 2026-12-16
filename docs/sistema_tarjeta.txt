@@ -1,0 +1,69 @@
+Linux localhost.localdomain 3.13.0-00298-g3c7cbb9-dirty #57 SMP Wed Jul 30 15:56:05 CST 2014 armv7l armv7l armv7l GNU/Linux
+
+processor	: 0
+model name	: ARMv7 Processor rev 0 (v7l)
+Features	: swp half thumb fastmult vfp edsp thumbee neon vfpv3 tls vfpd32 
+CPU implementer	: 0x41
+CPU architecture: 7
+CPU variant	: 0x3
+CPU part	: 0xc09
+CPU revision	: 0
+
+processor	: 1
+model name	: ARMv7 Processor rev 0 (v7l)
+Features	: swp half thumb fastmult vfp edsp thumbee neon vfpv3 tls vfpd32 
+CPU implementer	: 0x41
+CPU architecture: 7
+CPU variant	: 0x3
+CPU part	: 0xc09
+CPU revision	: 0
+
+Hardware	: Altera SOCFPGA
+Revision	: 0000
+Serial		: 0000000000000000
+
+             total       used       free     shared    buffers     cached
+Mem:          1007         97        909          0          4         45
+-/+ buffers/cache:         47        960
+Swap:            0          0          0
+
+Booting Linux on physical CPU 0x0
+Initializing cgroup subsys cpuset
+Linux version 3.13.0-00298-g3c7cbb9-dirty (root@matthew) (gcc version 4.6.3 (Sourcery CodeBench Lite 2012.03-57) ) #57 SMP Wed Jul 30 15:56:05 CST 2014
+CPU: ARMv7 Processor [413fc090] revision 0 (ARMv7), cr=10c5387d
+CPU: PIPT / VIPT nonaliasing data cache, VIPT aliasing instruction cache
+Machine model: Altera SOCFPGA Cyclone V SoC Development Kit
+Memory policy: Data cache writealloc
+On node 0 totalpages: 262144
+free_area_init_node: node 0, pgdat 807d6e40, node_mem_map 8081f000
+  Normal zone: 2048 pages used for memmap
+  Normal zone: 0 pages reserved
+  Normal zone: 262144 pages, LIFO batch:31
+PERCPU: Embedded 8 pages/cpu @8102c000 s11264 r8192 d13312 u32768
+pcpu-alloc: s11264 r8192 d13312 u32768 alloc=8*4096
+pcpu-alloc: [0] 0 [0] 1 
+Built 1 zonelists in Zone order, mobility grouping on.  Total pages: 260096
+Kernel command line: console=ttyS0,115200 root=/dev/mmcblk0p2 rw rootwait
+PID hash table entries: 4096 (order: 2, 16384 bytes)
+Dentry cache hash table entries: 131072 (order: 7, 524288 bytes)
+Inode-cache hash table entries: 65536 (order: 6, 262144 bytes)
+Memory: 1031120K/1048576K available (5884K kernel code, 262K rwdata, 1484K rodata, 379K init, 268K bss, 17456K reserved)
+Virtual kernel memory layout:
+    vector  : 0xffff0000 - 0xffff1000   (   4 kB)
+    fixmap  : 0xfff00000 - 0xfffe0000   ( 896 kB)
+    vmalloc : 0xc0800000 - 0xff000000   (1000 MB)
+    lowmem  : 0x80000000 - 0xc0000000   (1024 MB)
+    modules : 0x7f000000 - 0x80000000   (  16 MB)
+      .text : 0x80008000 - 0x8073a468   (7370 kB)
+      .init : 0x8073b000 - 0x80799c00   ( 379 kB)
+      .data : 0x8079a000 - 0x807db9f8   ( 263 kB)
+       .bss : 0x807db9f8 - 0x8081ea6c   ( 269 kB)
+SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+Hierarchical RCU implementation.
+NR_IRQS:16 nr_irqs:16 16
+sched_clock: 32 bits at 100MHz, resolution 10ns, wraps every 42949672950ns
+Console: colour dummy device 80x30
+Calibrating delay loop... 1594.16 BogoMIPS (lpj=7970816)
+pid_max: default: 32768 minimum: 301
+Mount-cache hash table entries: 512
+CPU: Testing write buffer coherency: ok

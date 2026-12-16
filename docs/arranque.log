@@ -1,0 +1,605 @@
+=~=~=~=~=~=~=~=~=~=~=~= PuTTY log 2026.12.04 10:51:08 =~=~=~=~=~=~=~=~=~=~=~=
+
+U-Boot SPL 2013.01.01 (Nov 04 2013 - 19:51:38)
+BOARD : Altera SOCFPGA Cyclone V Board
+SDRAM: Initializing MMR registers
+SDRAM: Calibrating PHY
+SEQ.C: Preparing to start memory calibration
+SEQ.C: CALIBRATION PASSED
+ALTERA DWMMC: 0
+
+
+U-Boot 2013.01.01 (Dec 29 2013 - 17:29:53)
+
+CPU   : Altera SOCFPGA Platform
+BOARD : Altera SOCFPGA Cyclone V Board
+DRAM:  1 GiB
+MMC:   ALTERA DWMMC: 0
+In:    serial
+Out:   serial
+Err:   serial
+Net:   mii0
+Hit any key to stop autoboot:  5  4  3  2  1  0 
+reading uImage
+3990320 bytes read in 1364 ms (2.8 MiB/s)
+reading socfpga.dtb
+18535 bytes read in 28 ms (645.5 KiB/s)
+reading soc_system.rbf
+7007184 bytes read in 2409 ms (2.8 MiB/s)
+fpgaintf
+ffd08028: 00000000    ....
+fpga2sdram
+ffc25080: 00000000    ....
+axibridge
+ffd0501c: 00000000    ....
+## Booting kernel from Legacy Image at 00007fc0 ...
+   Image Name:   Linux-3.13.0-00298-g3c7cbb9-dirt
+   Image Type:   ARM Linux Kernel Image (uncompressed)
+   Data Size:    3990256 Bytes = 3.8 MiB
+   Load Address: 00008000
+   Entry Point:  00008000
+## Flattened Device Tree blob at 00000100
+   Booting using the fdt blob at 0x00000100
+   XIP Kernel Image ... OK
+OK
+   Loading Device Tree to 03ff8000, end 03fff866 ... OK
+
+Starting kernel ...
+
+Booting Linux on physical CPU 0x0
+Initializing cgroup subsys cpuset
+Linux version 3.13.0-00298-g3c7cbb9-dirty (root@matthew) (gcc version 4.6.3 (Sourcery CodeBench Lite 2012.03-57) ) #57 SMP Wed Jul 30 15:56:05 CST 2014
+CPU: ARMv7 Processor [413fc090] revision 0 (ARMv7), cr=10c5387d
+CPU: PIPT / VIPT nonaliasing data cache, VIPT aliasing instruction cache
+Machine model: Altera SOCFPGA Cyclone V SoC Development Kit
+Memory policy: Data cache writealloc
+PERCPU: Embedded 8 pages/cpu @8102c000 s11264 r8192 d13312 u32768
+Built 1 zonelists in Zone order, mobility grouping on.  Total pages: 260096
+Kernel command line: console=ttyS0,115200 root=/dev/mmcblk0p2 rw rootwait
+PID hash table entries: 4096 (order: 2, 16384 bytes)
+Dentry cache hash table entries: 131072 (order: 7, 524288 bytes)
+Inode-cache hash table entries: 65536 (order: 6, 262144 bytes)
+Memory: 1031120K/1048576K available (5884K kernel code, 262K rwdata, 1484K rodata, 379K init, 268K bss, 17456K reserved)
+Virtual kernel memory layout:
+    vector  : 0xffff0000 - 0xffff1000   (   4 kB)
+    fixmap  : 0xfff00000 - 0xfffe0000   ( 896 kB)
+    vmalloc : 0xc0800000 - 0xff000000   (1000 MB)
+    lowmem  : 0x80000000 - 0xc0000000   (1024 MB)
+    modules : 0x7f000000 - 0x80000000   (  16 MB)
+      .text : 0x80008000 - 0x8073a468   (7370 kB)
+      .init : 0x8073b000 - 0x80799c00   ( 379 kB)
+      .data : 0x8079a000 - 0x807db9f8   ( 263 kB)
+       .bss : 0x807db9f8 - 0x8081ea6c   ( 269 kB)
+SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+Hierarchical RCU implementation.
+NR_IRQS:16 nr_irqs:16 16
+sched_clock: 32 bits at 100MHz, resolution 10ns, wraps every 42949672950ns
+Console: colour dummy device 80x30
+Calibrating delay loop... 1594.16 BogoMIPS (lpj=7970816)
+pid_max: default: 32768 minimum: 301
+Mount-cache hash table entries: 512
+CPU: Testing write buffer coherency: ok
+ftrace: allocating 18341 entries in 54 pages
+CPU0: thread -1, cpu 0, socket 0, mpidr 80000000
+Setting up static identity map for 0x559a50 - 0x559aa8
+CPU1: Booted secondary processor
+CPU1: thread -1, cpu 1, socket 0, mpidr 80000001
+Brought up 2 CPUs
+SMP: Total of 2 processors activated.
+CPU: All CPU(s) started in SVC mode.
+devtmpfs: initialized
+VFP support v0.3: implementor 41 architecture 3 part 30 variant 9 rev 4
+NET: Registered protocol family 16
+fpga bridge driver
+DMA: preallocated 256 KiB pool for atomic coherent allocations
+L310 cache controller enabled
+l2x0: 8 ways, CACHE_ID 0x410030c9, AUX_CTRL 0x32460000, Cache size: 512 kB
+syscon fffef000.l2-cache: regmap [mem 0xfffef000-0xfffeffff] registered
+syscon ffd05000.rstmgr: regmap [mem 0xffd05000-0xffd05fff] registered
+syscon ffc25000.sdrctl: regmap [mem 0xffc25000-0xffc25fff] registered
+syscon ff800000.l3regs: regmap [mem 0xff800000-0xff800fff] registered
+syscon ffd08000.sysmgr: regmap [mem 0xffd08000-0xffd0bfff] registered
+hw-breakpoint: found 5 (+1 reserved) breakpoint and 1 watchpoint registers.
+hw-breakpoint: maximum watchpoint size is 4 bytes.
+altera_hps2fpga_bridge fpgabridge.2: fpga bridge [hps2fpga] registered as device hps2fpga
+altera_hps2fpga_bridge fpgabridge.2: init-val not specified
+altera_hps2fpga_bridge fpgabridge.3: fpga bridge [lshps2fpga] registered as device lwhps2fpga
+altera_hps2fpga_bridge fpgabridge.3: init-val not specified
+altera_hps2fpga_bridge fpgabridge.4: fpga bridge [fpga2hps] registered as device fpga2hps
+altera_hps2fpga_bridge fpgabridge.4: init-val not specified
+bio: create slab <bio-0> at 0
+FPGA Mangager framework driver
+SCSI subsystem initialized
+usbcore: registered new interface driver usbfs
+usbcore: registered new interface driver hub
+usbcore: registered new device driver usb
+pps_core: LinuxPPS API ver. 1 registered
+pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+PTP clock support registered
+Switched to clocksource timer1
+NET: Registered protocol family 2
+TCP established hash table entries: 8192 (order: 3, 32768 bytes)
+TCP bind hash table entries: 8192 (order: 4, 65536 bytes)
+TCP: Hash tables configured (established 8192 bind 8192)
+TCP: reno registered
+UDP hash table entries: 512 (order: 2, 16384 bytes)
+UDP-Lite hash table entries: 512 (order: 2, 16384 bytes)
+NET: Registered protocol family 1
+RPC: Registered named UNIX socket transport module.
+RPC: Registered udp transport module.
+RPC: Registered tcp transport module.
+RPC: Registered tcp NFSv4.1 backchannel transport module.
+hw perfevents: enabled with ARMv7 Cortex-A9 PMU driver, 7 counters available
+arm-pmu arm-pmu: PMU:CTI successfully enabled for 2 cores
+NFS: Registering the id_resolver key type
+Key type id_resolver registered
+Key type id_legacy registered
+NTFS driver 2.1.30 [Flags: R/W].
+jffs2: version 2.2. (NAND) © 2001-2006 Red Hat, Inc.
+msgmni has been set to 2013
+io scheduler noop registered (default)
+fb0: altfb frame buffer device at 0x3f000000+0x177000
+Console: switching to colour frame buffer device 100x30
+Serial: 8250/16550 driver, 2 ports, IRQ sharing disabled
+ffc02000.serial0: ttyS0 at MMIO 0xffc02000 (irq = 194, base_baud = 6250000) is a 16550A
+console [ttyS0] enabled
+altera_fpga_manager ff706000.fpgamgr: fpga manager [Altera FPGA Manager] registered as minor 0
+brd: module loaded
+dw_spi_mmio fff01000.spi: master is unqueued, this is deprecated
+CAN device driver interface
+stmmac - user ID: 0x10, Synopsys ID: 0x37
+ Ring mode enabled
+ DMA HW capability register supported
+ Enhanced/Alternate descriptors
+	Enabled extended descriptors
+ RX Checksum Offload Engine supported (type 2)
+ TX Checksum insertion supported
+ Enable RX Mitigation via HW Watchdog Timer
+libphy: stmmac: probed
+eth0: PHY ID 00221611 at 1 IRQ POLL (stmmac-0:01) active
+dwc2 ffb40000.usb: unable to find phy
+dwc2 ffb40000.usb: EPs:15
+dwc2 ffb40000.usb: dedicated fifos
+dwc2 ffb40000.usb: 2560 invalid for host_rx_fifo_size. Check HW configuration.
+dwc2 ffb40000.usb: 2560 invalid for host_nperio_tx_fifo_size. Check HW configuration.
+dwc2 ffb40000.usb: DWC OTG Controller
+dwc2 ffb40000.usb: new USB bus registered, assigned bus number 1
+dwc2 ffb40000.usb: irq 160, io mem 0x00000000
+usb usb1: New USB device found, idVendor=1d6b, idProduct=0002
+usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+usb usb1: Product: DWC OTG Controller
+usb usb1: Manufacturer: Linux 3.13.0-00298-g3c7cbb9-dirty dwc2_hsotg
+usb usb1: SerialNumber: ffb40000.usb
+hub 1-0:1.0: USB hub found
+hub 1-0:1.0: 1 port detected
+usbcore: registered new interface driver usb-storage
+mousedev: PS/2 mouse device common for all mice
+i2c /dev entries driver
+I2c ocore probe 
+genirq: Setting trigger mode 3 for irq 72 failed (gic_set_type+0x0/0x110)
+==ft5406_ts_probe=
+input: ft5406_ts as /devices/virtual/input/input0
+==ft5406_ts_probe complete==
+
+I2c ocore probe over
+Synopsys Designware Multimedia Card Interface Driver
+dwmmc_socfpga ff704000.dwmmc0: Using internal DMA controller.
+dwmmc_socfpga ff704000.dwmmc0: Version ID is 240a
+dwmmc_socfpga ff704000.dwmmc0: DW MMC controller at irq 171, 32 bit host data width, 1024 deep fifo
+mmc_host mmc0: Bus speed (slot 0) = 12500000Hz (slot req 400000Hz, actual 390625HZ div = 16)
+dwmmc_socfpga ff704000.dwmmc0: 1 slots initialized
+ledtrig-cpu: registered to indicate activity on CPUs
+usbcore: registered new interface driver usbhid
+usbhid: USB HID core driver
+oprofile: using arm/armv7-ca9
+TCP: cubic registered
+NET: Registered protocol family 10
+sit: IPv6 over IPv4 tunneling driver
+NET: Registered protocol family 17
+NET: Registered protocol family 15
+can: controller area network core (rev 20120528 abi 9)
+NET: Registered protocol family 29
+can: raw protocol (rev 20120528)
+can: broadcast manager protocol (rev 20120528 t)
+can: netlink gateway (rev 20130117) max_hops=1
+dwmmc_socfpga ff704000.dwmmc0: data error, status 0x00000800
+mmc0: problem reading SD Status register.
+mmc_host mmc0: Bus speed (slot 0) = 12500000Hz (slot req 50000000Hz, actual 12500000HZ div = 0)
+mmc0: new high speed SDHC card at address 0001
+mmcblk0: mmc0:0001 SD8GB 7.24 GiB 
+8021q: 802.1Q VLAN Support v1.8
+Key type dns_resolver registered
+ThumbEE CPU extension supported.
+Registering SWP/SWPB emulation handler
+ mmcblk0: p1 p2 p3
+usb 1-1: new high-speed USB device number 2 using dwc2
+usb 1-1: New USB device found, idVendor=0424, idProduct=2512
+usb 1-1: New USB device strings: Mfr=0, Product=0, SerialNumber=0
+hub 1-1:1.0: USB hub found
+hub 1-1:1.0: 2 ports detected
+random: nonblocking pool is initialized
+kjournald starting.  Commit interval 5 seconds
+EXT3-fs (mmcblk0p2): using internal journal
+EXT3-fs (mmcblk0p2): recovery complete
+EXT3-fs (mmcblk0p2): mounted filesystem with ordered data mode
+VFS: Mounted root (ext3 filesystem) on device 179:2.
+devtmpfs: mounted
+Freeing unused kernel memory: 376K (8073b000 - 80799000)
+init: ureadahead main process (50) terminated with status 5
+Unable to handle kernel paging request at virtual address 00801108
+pgd = 80004000
+[00801108] *pgd=00000000
+Internal error: Oops: 80000005 [#1] SMP ARM
+Modules linked in:
+CPU: 1 PID: 11 Comm: ksoftirqd/1 Not tainted 3.13.0-00298-g3c7cbb9-dirty #57
+task: bf8d1000 ti: bf8da000 task.ti: bf8da000
+PC is at 0x801108
+LR is at rcu_process_callbacks+0x280/0x608
+pc : [<00801108>]    lr : [<80071118>]    psr: 200f0113
+sp : bf8dbe60  ip : 00000080  fp : bf8dbeb4
+r10: 0000000a  r9 : 00000fff  r8 : 00000000
+r7 : 00000004  r6 : e4bf1ab1  r5 : bf8da000  r4 : 81034638
+r3 : bfb50a81  r2 : 00801108  r1 : 00000000  r0 : bfb50a81
+Flags: nzCv  IRQs on  FIQs on  Mode SVC_32  ISA ARM  Segment kernel
+Control: 10c5387d  Table: 3fbb804a  DAC: 00000015
+Process ksoftirqd/1 (pid: 11, stack limit = 0xbf8da248)
+Stack: (0xbf8dbe60 to 0xbf8dc000)
+be60: 807d94a4 807db9d0 807d998c 8055bdc0 807aabc0 807a2440 807ab054 bf1ee600
+be80: 8103464c 807aabc0 bfb65800 00000001 8079c0a4 000000c9 00000009 00000001
+bea0: bf8da000 00000000 bf8dbf1c bf8dbeb8 80029174 80070ea4 80052c3c 8005296c
+bec0: 04208040 ffff8c2e 8079c0c0 807dc340 00000005 807a7e74 00000001 807973e0
+bee0: 8079c080 807d9630 00000024 00000100 bf8d1000 bf863780 bf8da000 807a7e80
+bf00: 00000000 00000001 00000000 00000000 bf8dbf34 bf8dbf20 80029394 8002903c
+bf20: 80556354 00000001 bf8dbf5c bf8dbf38 8004d058 8002934c 00000002 00000005
+bf40: bf863780 8004cec4 00000000 00000000 bf8dbfac bf8dbf60 80045260 8004ced0
+bf60: a8042044 00000001 00000001 bf863780 00000000 00030003 bf8dbf78 bf8dbf78
+bf80: 00000000 00000000 bf8dbf88 bf8dbf88 bf863800 8004517c 00000000 00000000
+bfa0: 00000000 bf8dbfb0 8000ef18 80045188 00000000 00000000 00000000 00000000
+bfc0: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+bfe0: 00000000 00000000 00000000 00000000 00000013 00000000 00440000 00180081
+[<80071118>] (rcu_process_callbacks+0x280/0x608) from [<80029174>] (__do_softirq+0x144/0x310)
+[<80029174>] (__do_softirq+0x144/0x310) from [<80029394>] (run_ksoftirqd+0x54/0x68)
+[<80029394>] (run_ksoftirqd+0x54/0x68) from [<8004d058>] (smpboot_thread_fn+0x194/0x1a0)
+[<8004d058>] (smpboot_thread_fn+0x194/0x1a0) from [<80045260>] (kthread+0xe4/0xf8)
+[<80045260>] (kthread+0xe4/0xf8) from [<8000ef18>] (ret_from_fork+0x14/0x20)
+Code: bad PC value
+---[ end trace a561949accb40c99 ]---
+
+U-Boot SPL 2013.01.01 (Nov 04 2013 - 19:51:38)
+BOARD : Altera SOCFPGA Cyclone V Board
+SDRAM: Initializing MMR registers
+SDRAM: Calibrating PHY
+SEQ.C: Preparing to start memory calibration
+SEQ.C: CALIBRATION PASSED
+ALTERA DWMMC: 0
+
+
+U-Boot 2013.01.01 (Dec 29 2013 - 17:29:53)
+
+CPU   : Altera SOCFPGA Platform
+BOARD : Altera SOCFPGA Cyclone V Board
+DRAM:  1 GiB
+MMC:   ALTERA DWMMC: 0
+In:    serial
+Out:   serial
+Err:   serial
+Net:   mii0
+Hit any key to stop autoboot:  5  4  3  2  1  0 
+reading uImage
+3990320 bytes read in 1364 ms (2.8 MiB/s)
+reading socfpga.dtb
+18535 bytes read in 29 ms (624 KiB/s)
+reading soc_system.rbf
+7007184 bytes read in 2408 ms (2.8 MiB/s)
+fpgaintf
+ffd08028: 00000000    ....
+fpga2sdram
+ffc25080: 00000000    ....
+axibridge
+ffd0501c: 00000000    ....
+## Booting kernel from Legacy Image at 00007fc0 ...
+   Image Name:   Linux-3.13.0-00298-g3c7cbb9-dirt
+   Image Type:   ARM Linux Kernel Image (uncompressed)
+   Data Size:    3990256 Bytes = 3.8 MiB
+   Load Address: 00008000
+   Entry Point:  00008000
+## Flattened Device Tree blob at 00000100
+   Booting using the fdt blob at 0x00000100
+   XIP Kernel Image ... OK
+OK
+   Loading Device Tree to 03ff8000, end 03fff866 ... OK
+
+Starting kernel ...
+
+Booting Linux on physical CPU 0x0
+Initializing cgroup subsys cpuset
+Linux version 3.13.0-00298-g3c7cbb9-dirty (root@matthew) (gcc version 4.6.3 (Sourcery CodeBench Lite 2012.03-57) ) #57 SMP Wed Jul 30 15:56:05 CST 2014
+CPU: ARMv7 Processor [413fc090] revision 0 (ARMv7), cr=10c5387d
+CPU: PIPT / VIPT nonaliasing data cache, VIPT aliasing instruction cache
+Machine model: Altera SOCFPGA Cyclone V SoC Development Kit
+Memory policy: Data cache writealloc
+PERCPU: Embedded 8 pages/cpu @8102c000 s11264 r8192 d13312 u32768
+Built 1 zonelists in Zone order, mobility grouping on.  Total pages: 260096
+Kernel command line: console=ttyS0,115200 root=/dev/mmcblk0p2 rw rootwait
+PID hash table entries: 4096 (order: 2, 16384 bytes)
+Dentry cache hash table entries: 131072 (order: 7, 524288 bytes)
+Inode-cache hash table entries: 65536 (order: 6, 262144 bytes)
+Memory: 1031120K/1048576K available (5884K kernel code, 262K rwdata, 1484K rodata, 379K init, 268K bss, 17456K reserved)
+Virtual kernel memory layout:
+    vector  : 0xffff0000 - 0xffff1000   (   4 kB)
+    fixmap  : 0xfff00000 - 0xfffe0000   ( 896 kB)
+    vmalloc : 0xc0800000 - 0xff000000   (1000 MB)
+    lowmem  : 0x80000000 - 0xc0000000   (1024 MB)
+    modules : 0x7f000000 - 0x80000000   (  16 MB)
+      .text : 0x80008000 - 0x8073a468   (7370 kB)
+      .init : 0x8073b000 - 0x80799c00   ( 379 kB)
+      .data : 0x8079a000 - 0x807db9f8   ( 263 kB)
+       .bss : 0x807db9f8 - 0x8081ea6c   ( 269 kB)
+SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=2, Nodes=1
+Hierarchical RCU implementation.
+NR_IRQS:16 nr_irqs:16 16
+sched_clock: 32 bits at 100MHz, resolution 10ns, wraps every 42949672950ns
+Console: colour dummy device 80x30
+Calibrating delay loop... 1594.16 BogoMIPS (lpj=7970816)
+pid_max: default: 32768 minimum: 301
+Mount-cache hash table entries: 512
+CPU: Testing write buffer coherency: ok
+ftrace: allocating 18341 entries in 54 pages
+CPU0: thread -1, cpu 0, socket 0, mpidr 80000000
+Setting up static identity map for 0x559a50 - 0x559aa8
+CPU1: Booted secondary processor
+CPU1: thread -1, cpu 1, socket 0, mpidr 80000001
+Brought up 2 CPUs
+SMP: Total of 2 processors activated.
+CPU: All CPU(s) started in SVC mode.
+devtmpfs: initialized
+VFP support v0.3: implementor 41 architecture 3 part 30 variant 9 rev 4
+NET: Registered protocol family 16
+fpga bridge driver
+DMA: preallocated 256 KiB pool for atomic coherent allocations
+L310 cache controller enabled
+l2x0: 8 ways, CACHE_ID 0x410030c9, AUX_CTRL 0x32460000, Cache size: 512 kB
+syscon fffef000.l2-cache: regmap [mem 0xfffef000-0xfffeffff] registered
+syscon ffd05000.rstmgr: regmap [mem 0xffd05000-0xffd05fff] registered
+syscon ffc25000.sdrctl: regmap [mem 0xffc25000-0xffc25fff] registered
+syscon ff800000.l3regs: regmap [mem 0xff800000-0xff800fff] registered
+syscon ffd08000.sysmgr: regmap [mem 0xffd08000-0xffd0bfff] registered
+hw-breakpoint: found 5 (+1 reserved) breakpoint and 1 watchpoint registers.
+hw-breakpoint: maximum watchpoint size is 4 bytes.
+altera_hps2fpga_bridge fpgabridge.2: fpga bridge [hps2fpga] registered as device hps2fpga
+altera_hps2fpga_bridge fpgabridge.2: init-val not specified
+altera_hps2fpga_bridge fpgabridge.3: fpga bridge [lshps2fpga] registered as device lwhps2fpga
+altera_hps2fpga_bridge fpgabridge.3: init-val not specified
+altera_hps2fpga_bridge fpgabridge.4: fpga bridge [fpga2hps] registered as device fpga2hps
+altera_hps2fpga_bridge fpgabridge.4: init-val not specified
+bio: create slab <bio-0> at 0
+FPGA Mangager framework driver
+SCSI subsystem initialized
+usbcore: registered new interface driver usbfs
+usbcore: registered new interface driver hub
+usbcore: registered new device driver usb
+pps_core: LinuxPPS API ver. 1 registered
+pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+PTP clock support registered
+Switched to clocksource timer1
+NET: Registered protocol family 2
+TCP established hash table entries: 8192 (order: 3, 32768 bytes)
+TCP bind hash table entries: 8192 (order: 4, 65536 bytes)
+TCP: Hash tables configured (established 8192 bind 8192)
+TCP: reno registered
+UDP hash table entries: 512 (order: 2, 16384 bytes)
+UDP-Lite hash table entries: 512 (order: 2, 16384 bytes)
+NET: Registered protocol family 1
+RPC: Registered named UNIX socket transport module.
+RPC: Registered udp transport module.
+RPC: Registered tcp transport module.
+RPC: Registered tcp NFSv4.1 backchannel transport module.
+hw perfevents: enabled with ARMv7 Cortex-A9 PMU driver, 7 counters available
+arm-pmu arm-pmu: PMU:CTI successfully enabled for 2 cores
+NFS: Registering the id_resolver key type
+Key type id_resolver registered
+Key type id_legacy registered
+NTFS driver 2.1.30 [Flags: R/W].
+jffs2: version 2.2. (NAND) © 2001-2006 Red Hat, Inc.
+msgmni has been set to 2013
+io scheduler noop registered (default)
+fb0: altfb frame buffer device at 0x3f000000+0x177000
+Console: switching to colour frame buffer device 100x30
+Serial: 8250/16550 driver, 2 ports, IRQ sharing disabled
+ffc02000.serial0: ttyS0 at MMIO 0xffc02000 (irq = 194, base_baud = 6250000) is a 16550A
+console [ttyS0] enabled
+altera_fpga_manager ff706000.fpgamgr: fpga manager [Altera FPGA Manager] registered as minor 0
+brd: module loaded
+dw_spi_mmio fff01000.spi: master is unqueued, this is deprecated
+CAN device driver interface
+stmmac - user ID: 0x10, Synopsys ID: 0x37
+ Ring mode enabled
+ DMA HW capability register supported
+ Enhanced/Alternate descriptors
+	Enabled extended descriptors
+ RX Checksum Offload Engine supported (type 2)
+ TX Checksum insertion supported
+ Enable RX Mitigation via HW Watchdog Timer
+libphy: stmmac: probed
+eth0: PHY ID 00221611 at 1 IRQ POLL (stmmac-0:01) active
+dwc2 ffb40000.usb: unable to find phy
+dwc2 ffb40000.usb: EPs:15
+dwc2 ffb40000.usb: dedicated fifos
+dwc2 ffb40000.usb: 2560 invalid for host_rx_fifo_size. Check HW configuration.
+dwc2 ffb40000.usb: 2560 invalid for host_nperio_tx_fifo_size. Check HW configuration.
+dwc2 ffb40000.usb: DWC OTG Controller
+dwc2 ffb40000.usb: new USB bus registered, assigned bus number 1
+dwc2 ffb40000.usb: irq 160, io mem 0x00000000
+usb usb1: New USB device found, idVendor=1d6b, idProduct=0002
+usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+usb usb1: Product: DWC OTG Controller
+usb usb1: Manufacturer: Linux 3.13.0-00298-g3c7cbb9-dirty dwc2_hsotg
+usb usb1: SerialNumber: ffb40000.usb
+hub 1-0:1.0: USB hub found
+hub 1-0:1.0: 1 port detected
+usbcore: registered new interface driver usb-storage
+mousedev: PS/2 mouse device common for all mice
+i2c /dev entries driver
+I2c ocore probe 
+genirq: Setting trigger mode 3 for irq 72 failed (gic_set_type+0x0/0x110)
+==ft5406_ts_probe=
+input: ft5406_ts as /devices/virtual/input/input0
+==ft5406_ts_probe complete==
+
+I2c ocore probe over
+Synopsys Designware Multimedia Card Interface Driver
+dwmmc_socfpga ff704000.dwmmc0: Using internal DMA controller.
+dwmmc_socfpga ff704000.dwmmc0: Version ID is 240a
+dwmmc_socfpga ff704000.dwmmc0: DW MMC controller at irq 171, 32 bit host data width, 1024 deep fifo
+mmc_host mmc0: Bus speed (slot 0) = 12500000Hz (slot req 400000Hz, actual 390625HZ div = 16)
+dwmmc_socfpga ff704000.dwmmc0: 1 slots initialized
+ledtrig-cpu: registered to indicate activity on CPUs
+usbcore: registered new interface driver usbhid
+usbhid: USB HID core driver
+oprofile: using arm/armv7-ca9
+TCP: cubic registered
+NET: Registered protocol family 10
+sit: IPv6 over IPv4 tunneling driver
+NET: Registered protocol family 17
+NET: Registered protocol family 15
+can: controller area network core (rev 20120528 abi 9)
+NET: Registered protocol family 29
+can: raw protocol (rev 20120528)
+can: broadcast manager protocol (rev 20120528 t)
+can: netlink gateway (rev 20130117) max_hops=1
+dwmmc_socfpga ff704000.dwmmc0: data error, status 0x00000800
+mmc0: problem reading SD Status register.
+mmc_host mmc0: Bus speed (slot 0) = 12500000Hz (slot req 50000000Hz, actual 12500000HZ div = 0)
+mmc0: new high speed SDHC card at address 0001
+mmcblk0: mmc0:0001 SD8GB 7.24 GiB 
+8021q: 802.1Q VLAN Support v1.8
+Key type dns_resolver registered
+ThumbEE CPU extension supported.
+Registering SWP/SWPB emulation handler
+ mmcblk0: p1 p2 p3
+kjournald starting.  Commit interval 5 seconds
+EXT3-fs (mmcblk0p2): using internal journal
+EXT3-fs (mmcblk0p2): recovery complete
+EXT3-fs (mmcblk0p2): mounted filesystem with ordered data mode
+VFS: Mounted root (ext3 filesystem) on device 179:2.
+devtmpfs: mounted
+Freeing unused kernel memory: 376K (8073b000 - 80799000)
+usb 1-1: new high-speed USB device number 2 using dwc2
+usb 1-1: New USB device found, idVendor=0424, idProduct=2512
+usb 1-1: New USB device strings: Mfr=0, Product=0, SerialNumber=0
+hub 1-1:1.0: USB hub found
+hub 1-1:1.0: 2 ports detected
+random: init urandom read with 20 bits of entropy available
+init: ureadahead main process (50) terminated with status 5
+ * Setting sensors limits       [80G [74G[ OK ]
+
+Unable to handle kernel NULL pointer dereference at virtual address 00000080
+pgd = be60c000
+[00000080] *pgd=3e52b831, *pte=00000000, *ppte=00000000
+Internal error: Oops: 17 [#1] SMP ARM
+Modules linked in:
+CPU: 0 PID: 347 Comm: start-stop-daem Not tainted 3.13.0-00298-g3c7cbb9-dirty #57
+task: be570800 ti: be54c000 task.ti: be54c000
+PC is at next_tgid+0x9c/0x100
+LR is at 0x0
+pc : [<80166928>]    lr : [<00000000>]    psr: a0000013
+sp : be54de80  ip : be54de80  fp : be54dea4
+r10: be54df58  r9 : 80168af0  r8 : 807a99f4
+r7 : be54dec8  r6 : bfb98480  r5 : 807a99f4  r4 : 00000095
+r3 : bfb985cc  r2 : 00000002  r1 : 00000000  r0 : bfb985d0
+Flags: NzCv  IRQs on  FIQs on  Mode SVC_32  ISA ARM  Segment user
+Control: 10c5387d  Table: 3e60c04a  DAC: 00000015
+Process start-stop-daem (pid: 347, stack limit = 0xbe54c248)
+Stack: (0xbe54de80 to 0xbe54e000)
+de80: 00000095 bfb9ac00 be54dec8 bfb9ac00 00000095 be54dee0 be54df14 be54dea8
+dea0: 80169c20 80166898 80168af0 bfb9ac00 00000000 00000000 0000000a 8016a6ac
+dec0: 00000033 bfbe9900 00000094 bfb9ac00 3100000a 80003834 be5c5a60 be54df58
+dee0: 00000095 bfb9ac00 00000000 be54df58 bfbe9900 be54df58 00000000 bf422020
+df00: be54c000 00000000 be54df2c be54df18 80166140 80169b7c bfbe9900 bf422088
+df20: be54df54 be54df30 80121064 801660fc 0000001d 8101e01f 00016008 00008000
+df40: 00000000 bfbe9900 be54dfa4 be54df58 801211fc 80120fec 80120e8c 00000000
+df60: 00000195 00000000 00016ad0 00016ab8 00007550 ffffffea 800f4ca0 00000000
+df80: 76eea000 00000003 00016008 0001600c 000000d9 8000f0a4 00000000 be54dfa8
+dfa0: 8000ee80 8012117c 00000003 00016008 00000003 00016020 00008000 00000000
+dfc0: 00000003 00016008 0001600c 000000d9 76f13820 00000000 00015330 00000000
+dfe0: 000000d9 7ec91b74 76e76b27 76e211e6 60000030 00000003 00000000 00000000
+[<80166928>] (next_tgid+0x9c/0x100) from [<80169c20>] (proc_pid_readdir+0xb0/0x1d0)
+[<80169c20>] (proc_pid_readdir+0xb0/0x1d0) from [<80166140>] (proc_root_readdir+0x50/0x54)
+[<80166140>] (proc_root_readdir+0x50/0x54) from [<80121064>] (iterate_dir+0x84/0xa8)
+[<80121064>] (iterate_dir+0x84/0xa8) from [<801211fc>] (SyS_getdents64+0x8c/0xe8)
+[<801211fc>] (SyS_getdents64+0x8c/0xe8) from [<8000ee80>] (ret_fast_syscall+0x0/0x30)
+Code: e2506000 0a000004 e596e2a8 e5960154 (e59e1080) 
+---[ end trace 0335cd5fb121b636 ]---
+Segmentation fault
+Unable to handle kernel NULL pointer dereference at virtual address 0000000c
+pgd = bfbb4000
+[0000000c] *pgd=00000000
+Internal error: Oops: 5 [#2] SMP ARM
+Modules linked in:
+CPU: 0 PID: 115 Comm: udevd Tainted: G      D      3.13.0-00298-g3c7cbb9-dirty #57
+task: bfb63400 ti: bf184000 task.ti: bf184000
+PC is at check_kill_permission.part.18+0x48/0xcc
+LR is at group_send_sig_info+0x88/0xa0
+pc : [<80032bd0>]    lr : [<80034ac8>]    psr: a00f0013
+sp : bf185e90  ip : bf185eb0  fp : bf185eac
+r10: 00000000  r9 : bf184000  r8 : 8000f0a4
+r7 : 00000025  r6 : 0000000f  r5 : bf184000  r4 : bfb98480
+r3 : 00000000  r2 : 00000000  r1 : bfbb9440  r0 : bfbd0900
+Flags: NzCv  IRQs on  FIQs on  Mode SVC_32  ISA ARM  Segment user
+Control: 10c5387d  Table: 3fbb404a  DAC: 00000015
+Process udevd (pid: 115, stack limit = 0xbf184248)
+Stack: (0xbf185e90 to 0xbf186000)
+5e80:                                     00000000 0000000f bf185ef4 0000000f
+5ea0: bf185ecc bf185eb0 80034ac8 80032b94 00000000 bfb98480 bf1ab040 bf185ef4
+5ec0: bf185eec bf185ed0 80034c14 80034a4c 00000000 00000095 bf184000 0000000f
+5ee0: bf185fa4 bf185ef0 8003659c 80034be0 7e876270 0000000f 00000000 00000000
+5f00: 00000073 00000000 bf185fa4 bf185f18 80155a60 80559258 00000000 bf571770
+5f20: 00000000 002dc6be 00000001 bf1e89b4 bf185f50 bf185f64 bf185f74 00000001
+5f40: bfb63400 80052c20 00100100 00200200 d68ec786 00000001 7e876158 00000008
+5f60: 7e876270 00000004 35534186 00000003 00000000 00000000 00000123 7701f190
+5f80: 00000021 00000003 00000025 8000f0a4 bf184000 00000000 00000000 bf185fa8
+5fa0: 8000ee80 80036518 7701f190 00000021 00000095 0000000f 00000002 76ff500c
+5fc0: 7701f190 00000021 00000003 00000025 0000030a 00000000 00000000 76ff6008
+5fe0: 76ff4e9c 7e8760ac 76fe1cc7 76e9ff7c 000f0010 00000095 00000000 00000000
+[<80032bd0>] (check_kill_permission.part.18+0x48/0xcc) from [<80034ac8>] (group_send_sig_info+0x88/0xa0)
+[<80034ac8>] (group_send_sig_info+0x88/0xa0) from [<80034c14>] (kill_pid_info+0x40/0x54)
+[<80034c14>] (kill_pid_info+0x40/0x54) from [<8003659c>] (SyS_kill+0x90/0x1a4)
+[<8003659c>] (SyS_kill+0x90/0x1a4) from [<8000ee80>] (ret_fast_syscall+0x0/0x30)
+Code: 0a000016 e59201ec e59431e8 e5902014 (e593100c) 
+---[ end trace 0335cd5fb121b637 ]---
+init: udev main process (115) killed by SEGV signal
+swap_free: Bad swap file entry 10000000
+BUG: Bad page map in process udevd  pte:00000040 pmd:3f1a3831
+addr:76e18000 vm_flags:00000075 anon_vma:  (null) mapping:bf5a0d44 index:4
+vma->vm_ops->fault: filemap_fault+0x0/0x47c
+vma->vm_file->f_op->mmap: generic_file_mmap+0x0/0x70
+CPU: 1 PID: 160 Comm: udevd Tainted: G      D      3.13.0-00298-g3c7cbb9-dirty #57
+init: udev main process ended, respawning
+[<80016cb0>] (unwind_backtrace+0x0/0x104) from [<80013148>] (show_stack+0x20/0x24)
+[<80013148>] (show_stack+0x20/0x24) from [<80554dfc>] (dump_stack+0x78/0x90)
+[<80554dfc>] (dump_stack+0x78/0x90) from [<800ec288>] (print_bad_pte+0x11c/0x1ac)
+[<800ec288>] (print_bad_pte+0x11c/0x1ac) from [<800ed938>] (unmap_single_vma+0x208/0x658)
+[<800ed938>] (unmap_single_vma+0x208/0x658) from [<800ee848>] (unmap_vmas+0x64/0x78)
+[<800ee848>] (unmap_vmas+0x64/0x78) from [<800f5760>] (exit_mmap+0xe8/0x208)
+[<800f5760>] (exit_mmap+0xe8/0x208) from [<80021dec>] (mmput+0x4c/0x100)
+[<80021dec>] (mmput+0x4c/0x100) from [<8002675c>] (do_exit+0x26c/0x990)
+[<8002675c>] (do_exit+0x26c/0x990) from [<80026fe0>] (do_group_exit+0x4c/0xd4)
+[<80026fe0>] (do_group_exit+0x4c/0xd4) from [<80027088>] (__wake_up_parent+0x0/0x30)
+[<80027088>] (__wake_up_parent+0x0/0x30) from [<8000ee80>] (ret_fast_syscall+0x0/0x30)
+swap_free: Bad swap file entry 04000000
+BUG: Bad page map in process udevd  pte:00000010 pmd:3f1a3831
+addr:76ee8000 vm_flags:00000075 anon_vma:  (null) mapping:bf596954 index:6d
+vma->vm_ops->fault: filemap_fault+0x0/0x47c
+vma->vm_file->f_op->mmap: generic_file_mmap+0x0/0x70
+CPU: 1 PID: 160 Comm: udevd Tainted: G    B D      3.13.0-00298-g3c7cbb9-dirty #57
+[<80016cb0>] (unwind_backtrace+0x0/0x104) from [<80013148>] (show_stack+0x20/0x24)
+[<80013148>] (show_stack+0x20/0x24) from [<80554dfc>] (dump_stack+0x78/0x90)
+[<80554dfc>] (dump_stack+0x78/0x90) from [<800ec288>] (print_bad_pte+0x11c/0x1ac)
+[<800ec288>] (print_bad_pte+0x11c/0x1ac) from [<800ed938>] (unmap_single_vma+0x208/0x658)
+[<800ed938>] (unmap_single_vma+0x208/0x658) from [<800ee848>] (unmap_vmas+0x64/0x78)
+[<800ee848>] (unmap_vmas+0x64/0x78) from [<800f5760>] (exit_mmap+0xe8/0x208)
+[<800f5760>] (exit_mmap+0xe8/0x208) from [<80021dec>] (mmput+0x4c/0x100)
+[<80021dec>] (mmput+0x4c/0x100) from [<8002675c>] (do_exit+0x26c/0x990)
+[<8002675c>] (do_exit+0x26c/0x990) from [<80026fe0>] (do_group_exit+0x4c/0xd4)
+[<80026fe0>] (do_group_exit+0x4c/0xd4) from [<80027088>] (__wake_up_parent+0x0/0x30)
+[<80027088>] (__wake_up_parent+0x0/0x30) from [<8000ee80>] (ret_fast_syscall+0x0/0x30)
